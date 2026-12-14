@@ -1,0 +1,5 @@
+{
+  "name": "nalap",
+  "version": "0.1.0",
+  "description": "nalap - txt split for DNS records, in TypeScript"
+}
